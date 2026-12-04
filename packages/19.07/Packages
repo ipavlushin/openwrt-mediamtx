@@ -1,0 +1,78 @@
+Package: mediamtx
+Version: 1.22.1
+Provides: mediamtx
+Architecture: aarch64_cortex-a53
+SHA256sum: 99472bf92ddce66e4276f3540bd0d7921736118e48c5c02df26c372f569ad959
+Size: 17439441
+Filename: mediamtx1.22.1_aarch64_cortex-a53.ipk
+Description: MediaMTX is a ready-to-use and zero-dependency real-time media server and media proxy that allows to publish, read, proxy, record and playback video and audio streams.
+License: MIT
+SourceDateEpoch: 1796246236
+Installed-Size: 17529374
+
+
+Package: mediamtx
+Version: 1.22.1
+Provides: mediamtx
+Architecture: aarch64_generic
+SHA256sum: a96dc8b62c52fc1eb9e073c8e027a982a97a4d8e84531c05c3e01f146ba6c202
+Size: 17439769
+Filename: mediamtx1.22.1_aarch64_generic.ipk
+Description: MediaMTX is a ready-to-use and zero-dependency real-time media server and media proxy that allows to publish, read, proxy, record and playback video and audio streams.
+License: MIT
+SourceDateEpoch: 1796246236
+Installed-Size: 17530033
+
+
+Package: mediamtx
+Version: 1.22.1
+Provides: mediamtx
+Architecture: arm_cortex-a7
+SHA256sum: 6856489db1c40076b96027e8a82bddf2f8654a859dbd09952c2ea09b1a129c9a
+Size: 17869508
+Filename: mediamtx1.22.1_arm_cortex-a7.ipk
+Description: MediaMTX is a ready-to-use and zero-dependency real-time media server and media proxy that allows to publish, read, proxy, record and playback video and audio streams.
+License: MIT
+SourceDateEpoch: 1796246236
+Installed-Size: 17937575
+
+
+Package: mediamtx
+Version: 1.22.1
+Provides: mediamtx
+Architecture: mips_24kc
+SHA256sum: 1c5aefaad64c4c9576da908ff5267d2f1826bd33006f92dab3134b538b972d0e
+Size: 13208875
+Filename: mediamtx1.22.1_mips_24kc.ipk
+Description: MediaMTX is a ready-to-use and zero-dependency real-time media server and media proxy that allows to publish, read, proxy, record and playback video and audio streams.
+License: MIT
+SourceDateEpoch: 1796246236
+Installed-Size: 13252060
+
+
+Package: mediamtx
+Version: 1.22.1
+Provides: mediamtx
+Architecture: mips_siflower
+SHA256sum: 7d766067ea2df1450d3eea959a8f996329d22c43bfd61e4a099f5480b7ca1fb9
+Size: 12964405
+Filename: mediamtx1.22.1_mips_siflower.ipk
+Description: MediaMTX is a ready-to-use and zero-dependency real-time media server and media proxy that allows to publish, read, proxy, record and playback video and audio streams.
+License: MIT
+SourceDateEpoch: 1796246236
+Installed-Size: 12997576
+
+
+Package: mediamtx
+Version: 1.22.1
+Provides: mediamtx
+Architecture: mipsel_24kc
+SHA256sum: 7a3057d8c0e6c85b7ca42bfd7632e8fcb3b6690d8eb3dd47923497810342bb95
+Size: 12965182
+Filename: mediamtx1.22.1_mipsel_24kc.ipk
+Description: MediaMTX is a ready-to-use and zero-dependency real-time media server and media proxy that allows to publish, read, proxy, record and playback video and audio streams.
+License: MIT
+SourceDateEpoch: 1796246236
+Installed-Size: 12997215
+
+
